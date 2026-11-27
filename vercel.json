@@ -29,7 +29,7 @@
   "env": {
     "APP_ENV": "production",
     "APP_KEY": "base64:TTGFi6K2ZpVa++etCWsuaLhV01Tk2F0sdqG6OWmGgpk=",
-    "APP_DEBUG": "false",
+    "APP_DEBUG": "true",
     "DB_CONNECTION": "sqlite",
     "DB_DATABASE": "/tmp/database.sqlite",
     "APP_CONFIG_CACHE": "/tmp/config.php",
