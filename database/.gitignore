@@ -1,1 +1,3 @@
-*.sqlite*
+# database.sqlite is tracked for Vercel deployment
+!.gitignore
+!database.sqlite
