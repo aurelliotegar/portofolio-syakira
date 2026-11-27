@@ -3,7 +3,7 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "vite build",
+        "build": "echo 'No build required for static assets'",
         "dev": "vite"
     },
     "devDependencies": {
