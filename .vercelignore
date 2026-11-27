@@ -1,0 +1,7 @@
+.env
+/vendor
+/node_modules
+/.git
+.env.backup
+.env.production
+portfolio_template
